@@ -1,14 +1,14 @@
 # kyc-ai-copilot
 Event-driven Enterprise AI architecture for UK KYC/CDD onboarding — Java 21, Spring Boot, Apache Kafka, PostgreSQL (pgvector), Presidio &amp; Spring AI
 
-# Event-Driven KYC AI Copilot (UK Banking Reference Architecture)
-
 ![Java 21](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
 ![Spring Boot 3.4](https://img.shields.io/badge/Spring%20Boot-3.4-6DB33F?logo=springboot&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-KRaft-231F20?logo=apachekafka&logoColor=white)
 ![PostgreSQL pgvector](https://img.shields.io/badge/PostgreSQL-17%20%2B%20pgvector-336791?logo=postgresql&logoColor=white)
 ![Spring AI](https://img.shields.io/badge/Spring%20AI-Bedrock%20%7C%20Azure%20%7C%20Ollama-6DB33F)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
+
+# Event-Driven KYC AI Copilot (UK Banking Reference Architecture)
 
 An enterprise, event-driven AI platform reference architecture for **Customer Due Diligence (CDD) & Know Your Customer (KYC)** onboarding in regulated UK financial services.
 
