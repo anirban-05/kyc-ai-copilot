@@ -3,6 +3,13 @@ Event-driven Enterprise AI architecture for UK KYC/CDD onboarding — Java 21, S
 
 # Event-Driven KYC AI Copilot (UK Banking Reference Architecture)
 
+![Java 21](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
+![Spring Boot 3.4](https://img.shields.io/badge/Spring%20Boot-3.4-6DB33F?logo=springboot&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-KRaft-231F20?logo=apachekafka&logoColor=white)
+![PostgreSQL pgvector](https://img.shields.io/badge/PostgreSQL-17%20%2B%20pgvector-336791?logo=postgresql&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-Bedrock%20%7C%20Azure%20%7C%20Ollama-6DB33F)
+![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
+
 An enterprise, event-driven AI platform reference architecture for **Customer Due Diligence (CDD) & Know Your Customer (KYC)** onboarding in regulated UK financial services.
 
 Designed to bridge modern generative AI with tier-1 banking governance, this system solves the hardest production blockers of enterprise AI: **PII leakage, hallucinated compliance decisions, LLM latency/rate-limit backpressure, prompt injection inside uploaded documents, and end-to-end regulatory auditability**.
@@ -259,8 +266,7 @@ Expected response (`202 Accepted`):
 
 ## Author & Copyright
 
-**Anirban Sarkar** — Principal Platform Architect & Technical Lead (Cloud, FinTech & Event-Driven Systems, London, UK)
-
+**Anirban Sarkar** — Platform Architect & Technical Lead
 [LinkedIn](https://www.linkedin.com/in/as05/) • [GitHub](https://github.com/anirban-05)
 
 > **Copyright (c) 2026 Anirban Sarkar. All Rights Reserved.**
