@@ -3,7 +3,7 @@ Event-driven Enterprise AI architecture for UK KYC/CDD onboarding — Java 21, S
 
 # Event-Driven KYC AI Copilot (UK Banking Reference Architecture)
 
-[![CI - Week 1 Ingestion Service](https://github.com/anirban-05/kyc-ai-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/anirban-05/kyc-ai-copilot/actions/workflows/ci.yml)
+[![CI - Ingestion Service](https://github.com/anirban-05/kyc-ai-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/anirban-05/kyc-ai-copilot/actions/workflows/ci.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
 ![Spring Boot 3.4](https://img.shields.io/badge/Spring%20Boot-3.4-6DB33F?logo=springboot&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-KRaft-231F20?logo=apachekafka&logoColor=white)
